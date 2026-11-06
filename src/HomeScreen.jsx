@@ -65,7 +65,7 @@ export default function HomeScreen(){
 
       {/*Events List*/}
       <div style={{ margin: '0 20px'}}>
-        <h3 style={{ color: '#424754', fontFamily: 'Georgia, serif'}}>showing: Today -{events.length} results</h3>
+        <h3 style={{ color: '#424754', fontFamily: 'Georgia, serif'}}> Showing: Today - {events.length} results</h3>
 
         {events.map(event => (
           <div key={event.id} style={{ backgroundColor: 'white', padding:'15px', borderRadius: '10px', marginBottom: '15px'}}>
