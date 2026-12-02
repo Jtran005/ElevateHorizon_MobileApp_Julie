@@ -1,3 +1,17 @@
+
+
+* { 
+  box-sizing: border-box;
+}
+
+body 
+{
+ margin: 0;
+ font-family: Calibri, system-ui, -apple-system, sans-serif;
+ color: #424754;
+ background-color: #3ca6e5;
+}
+
 :root {
   --text: #6b6375;
   --text-h: #08060d;
