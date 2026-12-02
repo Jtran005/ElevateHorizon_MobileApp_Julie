@@ -45,7 +45,7 @@ With the backend server running in one terminal, open a second terminal and run:
 
 
 
-Open http://localhost:5173 in your browser. Use Browser DevTools Responsive Design Mode (`Cmd + Option + I` then `Cmd + Shift + M`) to test mobile portrait and tablet landscape layouts.
+Open http://localhost:5173 in browser. Use Browser DevTools Responsive Design Mode (`Cmd + Option + I` then `Cmd + Shift + M`) to test mobile portrait and tablet landscape layouts.
 
 ### 4. Build the Android Debug APK (Capacitor)
 Requires Java JDK 21, Android Studio + default SDK, and `ANDROID_HOME` configured:
